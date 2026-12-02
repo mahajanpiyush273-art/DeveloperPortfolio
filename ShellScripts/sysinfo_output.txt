@@ -1,0 +1,22 @@
+============================================================
+System Information Report
+Name: Piyush Mahajan | Roll No: 2601730165 | Date: Wed Dec  2 16:57:23 UTC 2026
+============================================================
+
+CPU Information:
+Model   : 13th Gen Intel(R) Core(TM) i3-1315U
+Cores   : 4 physical cores (8 logical CPUs)
+
+Memory Usage:
+Total   : 7.6Gi
+Used    : 629Mi
+
+Top 3 Processes by CPU Usage:
+PID      USER       %CPU     %MEM     COMMAND
+367      piyush     24.5     0.1      systemd
+1        root       20.3     0.1      systemd
+165      root       10.7     0.3      networkd-dispat
+
+============================================================
+Report generated successfully.
+============================================================

@@ -4,7 +4,8 @@ Beginner Developer Ecosystem Portfolio created by **Piyush Mahajan** (Roll No: `
 
 - **GitHub:** [github.com/mahajanpiyush273-art](https://github.com/mahajanpiyush273-art)
 - **LinkedIn:** [linkedin.com/in/piymahajan](https://www.linkedin.com/in/piymahajan)
-- **Portfolio Site:** [mahajanpiyush273-art.github.io/DeveloperPortfolio](https://mahajanpiyush273-art.github.io/DeveloperPortfolio)
+- **Portfolio Website (GitHub Pages):** [https://mahajanpiyush273-art.github.io/DeveloperPortfolio/](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/)
+- **Technical Resume (PDF):** [Open Portfolio/resume.pdf](Portfolio/resume.pdf)
 
 ---
 
@@ -45,7 +46,7 @@ DeveloperPortfolio/
 4. **Developer Portfolio & Career Roadmap ([Portfolio/](Portfolio/) and [index.html](index.html))**
    - [Portfolio/resume.pdf](Portfolio/resume.pdf): One-page technical resume.
    - [Portfolio/learning_roadmap.md](Portfolio/learning_roadmap.md): Semester-wise plan from Semester 1 through Semester 3+ (AI & ML).
-   - [index.html](index.html): Portfolio webpage for GitHub Pages.
+   - [index.html](index.html): Portfolio webpage for GitHub Pages ([Live Site](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/)).
 
 ---
 

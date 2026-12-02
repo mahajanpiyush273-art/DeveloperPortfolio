@@ -1,0 +1,63 @@
+=== ls -la ~ ===
+total 84
+drwxr-x--- 12 piyush piyush 4096 Dec  2 16:31 .
+drwxr-xr-x  3 root   root   4096 Oct  2 14:28 ..
+-rw-------  1 piyush piyush 8076 Nov 25 19:43 .bash_history
+-rw-r--r--  1 piyush piyush  220 Oct  2 14:28 .bash_logout
+-rw-r--r--  1 piyush piyush 3771 Oct  2 14:28 .bashrc
+drwxr-x---  4 piyush piyush 4096 Oct  2 14:30 .cache
+drwxr-x---  4 piyush piyush 4096 Oct 29 04:45 .config
+-rw-r--r--  1 piyush piyush   66 Nov 21 13:05 .gitconfig
+-rw-------  1 piyush piyush   20 Nov 25 19:42 .lesshst
+drwx------  3 piyush piyush 4096 Oct 23 06:56 .local
+-rw-rw-r--  1 piyush piyush    0 Dec  2 04:53 .motd_shown
+-rw-r--r--  1 piyush piyush  807 Oct  2 14:28 .profile
+drwxr-xr-x  8 piyush piyush 4096 Dec  2 16:57 DeveloperPortfolio
+drwxr-xr-x  2 piyush piyush 4096 Dec  2 16:31 DeveloperPortfolio_Backups
+-rw-r--r--  1 piyush piyush    0 Oct 23 06:56 abc.txt
+drwxr-xr-x  2 piyush piyush 4096 Oct 23 17:44 abcd
+drwxr-xr-x  2 piyush piyush 4096 Oct 30 06:49 cse103_backups
+drwxr-xr-x  3 piyush piyush 4096 Oct 29 04:08 cse103_lab
+drwxr-xr-x  3 piyush piyush 4096 Nov 21 13:00 my_first_repo
+-rwxr-xr-x  1 piyush piyush  739 Oct 30 06:54 script6_sysreport.sh
+-rw-r--r--  1 piyush piyush 1620 Oct 30 06:54 system_report.txt
+drwxr-xr-x  3 piyush piyush 4096 Nov 25 19:36 track_repo
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1 20.7  0.1  24176 15376 ?        Ss   16:57   0:00 /sbin/init
+root           2  0.3  0.0   3820  2524 hvc0     Sl+  16:57   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   16:57   0:00 init-watcher
+root           7  0.7  0.0   4272  2740 hvc0     Sl+  16:57   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          64  5.4  0.3  50516 24004 ?        S<s  16:57   0:00 /usr/lib/systemd/systemd-journald
+systemd+      96  2.3  0.1  22432 14448 ?        Ss   16:57   0:00 /usr/lib/systemd/systemd-resolved
+root         102  7.6  0.1  34828 12024 ?        Ss   16:57   0:00 /usr/lib/systemd/systemd-udevd
+root         126  1.0  0.0  34620  7640 ?        S    16:57   0:00 (udev-worker)
+root         127  0.0  0.1  35056  8096 ?        S    16:57   0:00 (udev-worker)
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  173G  304G  37% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   32K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  524K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   68K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   68K  3.8G   1% /mnt/wslg/doc
+C:\             476G  173G  304G  37% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           777M   12K  777M   1% /run/user/1000
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       630Mi       6.5Gi       4.1Mi       620Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi

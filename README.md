@@ -48,7 +48,7 @@ DeveloperPortfolio/
    - [API/api_summary.md](API/api_summary.md): Short explanation of REST APIs, HTTP 200 vs 404 status codes, and the `jq` filter used.
 
 4. **Developer Portfolio & Career Roadmap ([Portfolio/](Portfolio/) and [index.html](index.html))**
-   - [Portfolio/resume.pdf](Portfolio/resume.pdf): One-page technical resume ([Direct PDF Link](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/Portfolio/resume.pdf)).
+   - [Portfolio/resume.pdf](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/Portfolio/resume.pdf): One-page technical resume (opens directly in browser; [Download raw PDF](https://raw.githubusercontent.com/mahajanpiyush273-art/DeveloperPortfolio/main/Portfolio/resume.pdf)).
    - [Portfolio/learning_roadmap.md](Portfolio/learning_roadmap.md): Semester-wise plan from Semester 1 through Semester 3+ (AI & ML).
    - [Portfolio/website/](Portfolio/website/home.html): Full multi-page portfolio website ([Vercel](https://portfolio-website-ruddy-beta-54.vercel.app/home.html) | [GitHub Pages](https://mahajanpiyush273-art.github.io/portfolio-website/) | [In-Repo Pages](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/Portfolio/website/home.html)).
    - [index.html](index.html): Capstone portfolio summary page ([Live Site](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/)).

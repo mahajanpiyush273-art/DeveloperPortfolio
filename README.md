@@ -4,8 +4,11 @@ Beginner Developer Ecosystem Portfolio created by **Piyush Mahajan** (Roll No: `
 
 - **GitHub:** [github.com/mahajanpiyush273-art](https://github.com/mahajanpiyush273-art)
 - **LinkedIn:** [linkedin.com/in/piymahajan](https://www.linkedin.com/in/piymahajan)
-- **Portfolio Website (GitHub Pages):** [https://mahajanpiyush273-art.github.io/DeveloperPortfolio/](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/)
-- **Technical Resume (PDF):** [Open Portfolio/resume.pdf](Portfolio/resume.pdf)
+- **Portfolio Website (Vercel):** [https://portfolio-website-ruddy-beta-54.vercel.app/home.html](https://portfolio-website-ruddy-beta-54.vercel.app/home.html)
+- **Portfolio Website (GitHub Pages):** [https://mahajanpiyush273-art.github.io/portfolio-website/](https://mahajanpiyush273-art.github.io/portfolio-website/)
+- **Portfolio Website Repo:** [github.com/mahajanpiyush273-art/portfolio-website](https://github.com/mahajanpiyush273-art/portfolio-website)
+- **Capstone Pages Site:** [https://mahajanpiyush273-art.github.io/DeveloperPortfolio/](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/)
+- **Technical Resume (PDF):** [Open Portfolio/resume.pdf](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/Portfolio/resume.pdf)
 
 ---
 
@@ -13,15 +16,16 @@ Beginner Developer Ecosystem Portfolio created by **Piyush Mahajan** (Roll No: `
 
 ```text
 DeveloperPortfolio/
-├── Linux/          # Q1 (CO1) - System profile, binary conversion, command outputs
-├── ShellScripts/   # Q2 (CO2) - sysinfo.sh, sysinfo_output.txt, backup.sh
-├── API/            # Q3 (CO3) - GitHub & JSONPlaceholder JSON responses + Python script + summary
-├── Portfolio/      # Q4 (CO4) - Resume PDF and personalised learning roadmap
-├── Screenshots/    # Supporting screenshots for backup script, GitHub, and LinkedIn
-├── assets/         # Static website assets
-├── .gitignore      # Ignores cache, venv, .env, OS files, backups, and temp files
-├── index.html      # GitHub Pages portfolio website
-└── README.md       # Project overview
+├── Linux/             # Q1 (CO1) - System profile, binary conversion, command outputs
+├── ShellScripts/      # Q2 (CO2) - sysinfo.sh, sysinfo_output.txt, backup.sh
+├── API/               # Q3 (CO3) - GitHub & JSONPlaceholder JSON responses + Python script + summary
+├── Portfolio/         # Q4 (CO4) - Resume PDF, learning roadmap, and full portfolio website
+│   └── website/       # Multi-page portfolio website (home, about, skills, projects, achievements, contact)
+├── Screenshots/       # Supporting screenshots for backup script, GitHub, and LinkedIn
+├── assets/            # Static website assets
+├── .gitignore         # Ignores cache, venv, .env, OS files, backups, and temp files
+├── index.html         # GitHub Pages capstone portfolio summary page
+└── README.md          # Project overview & links
 ```
 
 ---
@@ -44,9 +48,10 @@ DeveloperPortfolio/
    - [API/api_summary.md](API/api_summary.md): Short explanation of REST APIs, HTTP 200 vs 404 status codes, and the `jq` filter used.
 
 4. **Developer Portfolio & Career Roadmap ([Portfolio/](Portfolio/) and [index.html](index.html))**
-   - [Portfolio/resume.pdf](Portfolio/resume.pdf): One-page technical resume.
+   - [Portfolio/resume.pdf](Portfolio/resume.pdf): One-page technical resume ([Direct PDF Link](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/Portfolio/resume.pdf)).
    - [Portfolio/learning_roadmap.md](Portfolio/learning_roadmap.md): Semester-wise plan from Semester 1 through Semester 3+ (AI & ML).
-   - [index.html](index.html): Portfolio webpage for GitHub Pages ([Live Site](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/)).
+   - [Portfolio/website/](Portfolio/website/home.html): Full multi-page portfolio website ([Vercel](https://portfolio-website-ruddy-beta-54.vercel.app/home.html) | [GitHub Pages](https://mahajanpiyush273-art.github.io/portfolio-website/) | [In-Repo Pages](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/Portfolio/website/home.html)).
+   - [index.html](index.html): Capstone portfolio summary page ([Live Site](https://mahajanpiyush273-art.github.io/DeveloperPortfolio/)).
 
 ---
 

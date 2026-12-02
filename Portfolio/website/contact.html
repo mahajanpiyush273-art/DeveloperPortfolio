@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Piyush Mahajan</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+
+    <nav aria-label="Main navigation">
+        <div id="p1"><a href="home.html"><img src="logo.png" alt="Piyush Mahajan" class="nav-logo"><b>Piyush.dev</b></a></div>
+
+        <div id="p2">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="achievments.html">Achievements</a>
+            <a href="contact.html" class="active" aria-current="page">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="contact">
+
+            <h1 id="c1">Let's Connect! ✉️</h1>
+            <p class="intro">Have a project, hackathon, or collaboration idea? Reach out directly.</p>
+
+            <div class="contact-content">
+
+                <div class="contact-info">
+                    <h2 id="c2">Get in Touch</h2>
+
+                    <ul class="contact-list">
+                        <li>📧 <strong>Email:</strong> <a href="mailto:mahajanpiyush273@gmail.com">mahajanpiyush273@gmail.com</a></li>
+                        <li>📱 <strong>Phone:</strong> <a href="tel:+919540320655">9540320655</a></li>
+                        <li>📍 <strong>Location:</strong> Gurugram, Haryana</li>
+                        <li>💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/piymahajan" target="_blank" rel="noopener noreferrer">linkedin.com/in/piymahajan</a></li>
+                        <li>💻 <strong>GitHub:</strong> <a href="https://github.com/mahajanpiyush273-art" target="_blank" rel="noopener noreferrer">github.com/mahajanpiyush273-art</a></li>
+                    </ul>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h2>Send a Message</h2>
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="Enter your email" required>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+
+                    <button type="submit" class="btn">Send Message ✉️</button>
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+                </form>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div id="f1">
+            <a href="#top" id="f11"><img src="logo.png" alt="" class="footer-logo">Piyush.dev</a>
+            <p>B.Tech CSE (AI &amp; ML) • Gurugram, Haryana</p>
+        </div>
+
+        <div id="f2">Piyush Mahajan | © 2026</div>
+
+        <a href="#top" id="f3">Back to Top ↑</a>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+            var name = document.getElementById('name').value.trim();
+            var email = document.getElementById('email').value.trim();
+            var message = document.getElementById('message').value.trim();
+            var subject = encodeURIComponent('Portfolio Contact from ' + name);
+            var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+
+            document.getElementById('formStatus').textContent =
+                'Opening your email app to send a message to mahajanpiyush273@gmail.com...';
+            window.location.href = 'mailto:mahajanpiyush273@gmail.com?subject=' + subject + '&body=' + body;
+        });
+    </script>
+
+</body>
+</html>
